@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 Line from featureA
+
+Line from featureB
+ featureB
+Final merged line from both features
